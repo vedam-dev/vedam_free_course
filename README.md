@@ -13,6 +13,10 @@ A Next.js application for managing and delivering free educational content with 
 - **Client-Side Certificate Generation**: HTML-to-image certificate creation using html2canvas
 - **Responsive Design**: Mobile-first responsive design using Material-UI
 
+## Operational Documentation
+
+- [Homepage Content Runbook](./HOMEPAGE_CONTENT_RUNBOOK.md): how the public homepage, course catalog, static assets, Supabase-backed content rows, upload endpoints, and video playback constraints fit together.
+
 ## Analytics Dashboard
 
 The analytics dashboard (`/analytics`) provides comprehensive insights into your UTM campaign performance:
