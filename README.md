@@ -13,6 +13,10 @@ A Next.js application for managing and delivering free educational content with 
 - **Client-Side Certificate Generation**: HTML-to-image certificate creation using html2canvas
 - **Responsive Design**: Mobile-first responsive design using Material-UI
 
+## Operational Documentation
+
+- [Homepage Content Runbook](./HOMEPAGE_CONTENT_RUNBOOK.md) - Codepaths, data contracts, asset ownership, upload modes, and troubleshooting for the CodeSprint homepage, course cards, and video watch flow.
+
 ## Analytics Dashboard
 
 The analytics dashboard (`/analytics`) provides comprehensive insights into your UTM campaign performance:
